@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filas y columnas Bootstrap</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+</head>
+
+<body>
+    <style>
+        [class^="col"]:nth-child(even) {
+            background-color: teal;
+        }
+        
+        [class^="col"]:nth-child(odd) {
+            background-color: orange;
+        }
+    </style>
+    <div class="container">
+        <div class="row">
+            <div class="col">Columna 1</div>
+            <div class="col">Columna 2</div>
+            <div class="col">Columna 3</div>
+
+        </div>
+
+        <div class="row">
+            <div class="col">Clase Col</div>
+            <div class="col-auto">Clase col-auto</div>
+            <div class="col">Clase col</div>
+        </div>
+
+        <div class="row">
+            <div class="col-4">Clase col-4</div>
+            <div class="col-3">Clase col-3</div>
+            <div class="col-3">Clase col-3</div>
+            <div class="col-8">Clase col-8</div>
+
+        </div>
+
+        <div class="row">
+            <div class="col-xs-12 col-sm-8 col-md-6 col-lg-4 col-xl-2 col-xxl-6">col-xs-12 col-sm-8 col-md-6 col-lg-4 col-xl-2 col-xxl-6</div>
+            <div class="col-xs-12 col-sm-4 col-md-6 col-lg-8 col-xl-2 col-xxl-6">col-xs-12 col-sm-4 col-md-6 col-lg-8 col-xl-2 col-xxl-6</div>
+        </div>
+        <div class="row">
+            <div class="col-4">Columna 1</div>
+            <div class="col-4">Columna 2</div>
+            <div class="w-100"></div>
+            <div class="col-4">Columna 3</div>
+            <div class="col-4">Columna 4</div>
+
+        </div>
+        <div class="row row-cols-auto">
+            <div>Granos</div>
+            <div>de</div>
+            <div>Cafe</div>
+            <div>y galletitas</div>
+
+        </div>
+    </div>
+    <!--JQuery-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <!--Popper-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+    <!--JS Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+
+
+
+</body>
+
+</html>

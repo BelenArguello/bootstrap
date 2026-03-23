@@ -1,0 +1,146 @@
+-Colores
+            primary --> azul
+            secondary --> gris
+            succes --> verde
+            danger --> rojo
+            warning --> amarillo
+            info --> turquesa
+            light --> blanco gris
+            dark --> negro 80%
+            white --> blanco
+            transparent --> transparente
+            white-50 --> blanco 50
+            black-50 --> negro 50
+            muted --> gris claro
+            body --> negro 100%
+    Colores de fondo
+        Sintaxis: 
+            bg-color
+
+            bg-gradient
+
+            bg-opacity-valor
+                valor = 10 | 25 | 50 | 75 
+
+                primary --> azul
+                secondary --> gris
+                succes --> verde
+                danger --> rojo
+                warning --> amarillo
+                info --> turquesa
+                light --> blanco gris
+                dark --> negro 80%
+                white --> blanco
+                transparent --> transparente
+                 body --> como color de fondo es blanco
+
+    Color de texto
+        sintaxis:
+        text-color --> textos normales
+                primary --> azul
+                secondary --> gris
+                succes --> verde
+                danger --> rojo
+                warning --> amarillo
+                info --> turquesa
+                light --> blanco gris
+                dark --> negro 80%
+                white --> blanco
+                muted --> gris claro
+                body --> negro 100%
+            
+            link-{color} --> textos actuan como hipervinculos (<a>)
+                            Estilos en :hover y :focus
+
+            text-opacity-{valor} --> Agrega opacidad a color de texto que hayamos definido.
+                     Valor: 25 | 50 | 75      
+
+Bordes   
+
+    -Añadir bordes:
+        border
+        border-lado
+              -top
+              -end
+              -botton
+              -start
+
+    -Eliminar bordes:
+        border-0
+        border-lado-0
+
+    -Añadir colores de bordes:
+        border-color
+            -primary
+            -secondary
+            -success
+            -danger
+            -warning
+            -info
+            -light
+            -dark
+            -white
+        border-{valor}
+        Valor: 1 | 2 | 3 | 4 | 5
+
+Bordes redondeados:
+    -Añadir bordes redondeados
+        rounded
+        rounded-circle
+        rounded-pill
+        rounded-lado
+               -top
+               -botton
+               -start 
+               -end
+
+    -Eliminar bordes redondeados
+        rounded-0
+
+    -Tamanhos de bordes redondeados
+        rounded-tamanhos
+                -1 equivalente a pequenho
+                -2 equivalente a mediano
+                -3 equivalente a grande
+
+
+Float
+    sintaxis: 
+        float-direccion
+
+        float-tamanho-direccion
+
+        direccion: left | right | none
+
+        tamanho: sm | md |lg | xl
+
+Clear
+
+    clearfix
+
+Display
+    Sintaxis:
+    d-tipoDisplay
+
+    d-tamanho-tipoDisplay
+
+        Tamanhos --> sm, md, lg, xl
+
+        Tipo display --> inline
+                         block
+                         none
+Embed
+
+    embed-responsive
+
+    embed-responsive-tamanodelVideo
+                    -21by9
+                    -16by9
+                    -4by3
+                    -1by-1
+    embed-responsive-item
+
+Icono de cierre  
+    close
+    aria-label
+    &time;

@@ -1,0 +1,145 @@
+container: centrar el contenido
+	container-tamaño: centrar el contenido del elemento en una tamanho especial
+	Tamanhos = sm, md, lg, xl, xxl
+	container-fluid: Abarcar el 100% del ancho de la pagina en todos los tamanhos
+
+Filas 
+    -row-cols-numero
+
+    -row-cols-tamanho-numero
+        xs Menos de 578px
+        sm Mas de 576px y menos de 768px
+        md Mas de 768px y menos de 992px
+        lg Mas de 992px y menos de 1200px
+        xl Mas de 1200px y menos de 1400px
+        xxl Mas de 1400px
+
+    -row-cols-auto
+        El ancho de las columnas que esta dentro de la row va a ser igual al contenido que guarda
+Columnas
+    -col
+        col:Dividir las 12 columnas en el numero de columnas que hay dentro de un row
+
+        col-auto: El ancho del elemento es igual a su contenido
+
+        col-numero: El ancho de columna es igual al numero que le pases
+
+        col-tamanho:
+        xs Menos de 576px
+        sm Mas de 576px y menos de 768px
+        md Mas de 768px y menos de 992px
+        lg Mas de 992px y menos de 1200px
+        xl Mas de 1200px y menos de 1400px
+        xxl Mas de 1400 px
+
+
+        col-tamanho-auto:
+        xs Menos de 576px
+        sm Mas de 576px y menos de 768px
+        md Mas de 768px y menos de 992px
+        lg Mas de 992px y menos de 1200px
+        xl Mas de 1200px y menos de 1400px
+        xxl Mas de 1400 px
+
+        col-tamanho-numero:
+
+    w-100
+
+Alineacion:
+    -Sintaxis
+         eje-modo-ubicacion
+    Eje:
+        main axis --> justify
+        cross axis --> align
+
+    Modo:
+        content --> Grupo
+        items --> linea 
+        self --> individual
+
+    ubicacion
+        -align: start --> inicio
+                center --> centro
+                end  --> fin
+
+        -justify: start --> inicio
+                  center --> centro
+                  end --> final
+                  around --> alrededor
+                  between --> entre
+                  evenly --> igualmente
+
+no-gutters g-0: eliminar los margenes negativos que tiene la clase row y los paddingss horizontales de los elementos de la clase col y sus variantes
+    -Gutter en los cuatro lados
+            g-valor
+            g-pantalla-valor
+
+            Valor:
+                 1, 2, 3, 4, 5
+
+            Pantalla: 
+                xs, sm, md, lg, xl, xxl
+
+    -Gutters en horizontal
+            gx-valor
+            gx-pantalla-valor
+
+            Valor:
+                 1, 2, 3, 4, 5
+
+            Pantalla: 
+                xs, sm, md, lg, xl, xxl
+
+
+    -Gutters en vertical
+        gy-valor
+        gy-pantalla-valor
+
+         Valor:
+                 1, 2, 3, 4, 5
+
+            Pantalla: 
+                xs, sm, md, lg, xl, xxl
+
+Desplazamiento
+    Offset
+        Sintaxis:
+        offset-tamanho-numero
+
+        tamanho --> Opcional
+        numero --> numero de columnas
+
+    Margin
+         Sintaxis:
+         direccion-tamanho-auto
+         ms-sm-auto
+         me-auto
+
+         direccion: direccion del Margin
+            ms --> margin left
+            me --> margin right
+
+         tamanho Opcional:
+             xs Menos de 576px
+             sm Mas de 576px y menos de 768px
+             md Mas de 768px y menos de 992px
+             lg Mas de 992px y menos de 1200px
+             xl Mas de 1200px y menos de 1400px
+             xxl Mas de 1400 px
+
+         auto: palabra clave
+
+Ro-ordenamiento
+        Sintaxis:
+            order-tamanho-numero
+
+            tamanho: Opcional
+            numero de 1 al 5
+
+            order-first --> Pone la columna hasta el inicio
+            order-last --> pone la columna hasta el final
+
+
+Anidacion: consiste en introducir columnas dentro de columnas
+
+

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-pink justify-content-between">
+        <!--Brand-->
+        <a href="#" class="navbar-brand">
+            <img src="./img/fotos reciclaje.avif" alt="Fotos de reciclaje" loading="lazy" class="navbar-brand__img"> Marca
+        </a>
+        <!--Button collapse-->
+        <button class="navbar-toggler" data-toggle="collapse" data-target="#contenido-nav" aria-controls="contenido-nav" aria-expanded="false">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!--Nav content-->
+        <div class="collapse navbar-collapse  flex-grow-0" id="contenido-nav">
+            <ul class="navbar-nav ">
+                <!--Home-->
+                <li class="nav-item active">
+                    <a href="#" class="nav-link">Home</a>
+                </li>
+                <!--About me-->
+                <li class="nav-item ">
+                    <a href="#" class="nav-link">About me</a>
+                </li>
+                <!--Servicios-->
+                <li class="nav-item dropdown">
+                    <!--btn-->
+
+                    <a href="#" class="nav-link dropdown-toggle" id="btn-dropdown-service" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Servicios</a>
+                    <!--Content-->
+                    <div class="dropdown-menu" aria-labelledby="btn-dropdown-service">
+                        <a href="#" class="dropdown-item">Design</a>
+                        <a href="#" class="dropdown-item">Video</a>
+                        <a href="#" class="dropdown-item">Photography</a>
+                    </div>
+                </li>
+                <!--Contacto-->
+                <li class="nav-item ">
+                    <a href="#" class="nav-link">Contacto</a>
+                </li>
+                <!--Formulario
+                    <form action="#" class="form-inline">
+                        <input type="text" placeholder="buscar" class="form-control me-3" />
+                        <button type="submit" class="btn btn-success ">Buscar</button>
+                    </form>-->
+            </ul>
+
+        </div>
+
+
+    </nav>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger justify-content-between">
+        <div class="container">
+            <!--Brand-->
+            <a href="#" class="navbar-brand">
+                <img src="./img/fotos reciclaje.avif" alt="Fotos de reciclaje" loading="lazy" class="navbar-brand__img"> Marca
+            </a>
+            <!--Button collapse-->
+            <button class="navbar-toggler" data-toggle="collapse" data-target="#contenido-nav" aria-controls="contenido-nav" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+            <!--Nav content-->
+            <div class="collapse navbar-collapse  flex-grow-0" id="contenido-nav">
+                <ul class="navbar-nav ">
+                    <!--Home-->
+                    <li class="nav-item active">
+                        <a href="#" class="nav-link">Home</a>
+                    </li>
+                    <!--About me-->
+                    <li class="nav-item ">
+                        <a href="#" class="nav-link">About me</a>
+                    </li>
+                    <!--Servicios-->
+                    <li class="nav-item dropdown">
+                        <!--btn-->
+
+                        <a href="#" class="nav-link dropdown-toggle" id="btn-dropdown-service" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Servicios</a>
+                        <!--Content-->
+                        <div class="dropdown-menu" aria-labelledby="btn-dropdown-service">
+                            <a href="#" class="dropdown-item">Design</a>
+                            <a href="#" class="dropdown-item">Video</a>
+                            <a href="#" class="dropdown-item">Photography</a>
+                        </div>
+                    </li>
+                    <!--Contacto-->
+                    <li class="nav-item ">
+                        <a href="#" class="nav-link">Contacto</a>
+                    </li>
+                    <!--Formulario
+                    <form action="#" class="form-inline">
+                        <input type="text" placeholder="buscar" class="form-control me-3" />
+                        <button type="submit" class="btn btn-success ">Buscar</button>
+                    </form>-->
+                </ul>
+
+            </div>
+        </div>
+
+    </nav>
+
+
+
+    <!--JQuery-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <!--Popper-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+    <!--JS Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+
+</body>
+
+</html>

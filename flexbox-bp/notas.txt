@@ -1,0 +1,109 @@
+Clases para elemento padre.
+display//mostrar
+    d-flex
+
+    Tamano receptivo
+    d-pantalla-flex
+
+
+flex-direccion
+    flex-row --row
+    flex-rw-reverse -- row reverse
+    flex-column  -- column
+    flex-column-reverse  --column reverse
+
+    tamano receptivos
+    flex-pantalla-row
+                 -row-reverse
+                 -column
+                 -column-reverse
+
+flex-wrap:
+    flex-nowrap
+    flex-wrap
+    flex-wrap-reverse
+
+    Tamanos receptivos
+        flex-pantalla-no-wrap
+                      wrap
+                      wrap-reverse
+
+justify-content:
+
+    justify-content-start
+                    -end
+                    -center
+                    -between
+                    -around
+
+    Tamanos receptivos
+        justify-content-pantalla-start
+                                -end
+                                -center
+                                -between
+                                -around
+
+align-items alinea linea por linea
+    align-items-start
+                -end
+                -center
+                -baseline
+                -stretch
+
+    Tamanos receptivos
+    align-items-pantalla-direccion
+
+align-content alinea por grupo
+    align-content-start
+                -end
+                -center
+                -between
+                -around
+                -stretch
+    Tamanos receptivos
+    align-content-pantalla-direccion
+
+
+CLASES DE LOS ELEMENTOS HIJOS
+
+order:
+    order-1
+         -2
+         ...
+         -12
+
+    Tamanos receptivo
+        orden-pantalla-1
+                      -2
+                      ...
+                      -12
+
+flex-grow:
+    flex-grow-0 --> No crezca
+    flex-grow-1 --> Si crezca
+
+    Tamano receptivos
+    flex-pantalla-grow-0
+
+flex-shrink:
+    flex-shrink-0 no se va a encoger
+    flex-shrink-1 si se encoge
+
+    Tamanos receptivos
+    flex-pantalla-shrink-0
+                        -1
+
+align-self:
+
+    align-self-start
+                -end
+                -center
+                -baseline
+                -stretch
+
+    Tamanos receptivos
+        align-self-pantalla-start
+                             -end
+                             -center
+                            -baseline
+                            -stretch

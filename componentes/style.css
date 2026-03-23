@@ -1,0 +1,53 @@
+.breadcrumb-item+.breadcrumb-item:before {
+    color: red;
+    content: ">";
+}
+
+
+/*.carousel-indicators li {
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    background-color: yellow;
+}*/
+
+.caption-center {
+    top: 40%;
+}
+
+.bg-jumbotron {
+    background-image: url(./img/fotos\ reciclaje.avif);
+    background-size: cover;
+    background-position: 40%;
+    height: 70vh;
+}
+
+:root {
+    --color-white-blue: #eff2f5;
+}
+
+body,
+.bg-white-blue {
+    background-color: var(--color-white-blue);
+}
+
+.media-img {
+    --tamano: 60px;
+    height: var(--tamano);
+    width: var(--tamano);
+    object-fit: cover;
+    margin-right: 10PX;
+    border-radius: 100%;
+}
+
+.tamano-tarjeta {
+    width: 300px;
+}
+
+.navbar-brand__img {
+    width: 55px;
+}
+
+.bg-pink {
+    background-color: plum;
+}

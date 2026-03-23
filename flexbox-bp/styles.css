@@ -1,0 +1,15 @@
+body {
+    font-size: 30px;
+}
+
+.flex-content {
+    --tamano: 500px;
+    width: var(--tamano);
+    height: var(--tamano);
+}
+
+.flex-item {
+    --tamano: 100px;
+    width: var(--tamano);
+    height: var(--tamano);
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alineacion de elementos</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+
+</head>
+
+<style>
+    span {
+        background-color: lightblue;
+        font-size: 12px;
+    }
+    
+    p {
+        background-color: #dad9d9;
+        text-decoration: underline #2e2e2e;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="row row-cols-1">
+
+            <h1>Alineacion de elementos</h1>
+            <hr />
+            <h2>Elementos inline</h2>
+            <p>Alineacion <span class="align-baseline">baseline</span></p>
+            <p>Alineacion <span class="align-top">top</span></p>
+            <p>Alineacion <span class="align-middle">middle</span></p>
+            <p>Alineacion <span class="align-bottom">bottom</span></p>
+            <p>Alineacion <span class="align-text-top">text-top</span></p>
+            <p>Alineacion <span class="align-text-bottom">text-bottom</span></p>
+        </div>
+        <hr />
+        <div class="row row-cols-1">
+
+            <h2>Celdas</h2>
+            <table border class="mb-5" style="height: 100px;">
+                <tbody>
+                    <tr>
+                        <td class="align-baseline">Baseline</td>
+                        <td class="align-top">Top</td>
+                        <td class="align-middle">Middle</td>
+                        <td class="align-bottom">Bottom</td>
+                        <td class="align-text-top">Text top</td>
+                        <td class="align-text-bottom">Text bottom</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+    <!--JQuery-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <!--Popper-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+    <!--JS Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,147 @@
+Espaciado
+    Espaciados: 
+        espacioUBICACION-tamanho
+        espacioUBICACION-pantalla-tamanho
+
+        Espacio --> m|p
+
+        Ubicacion --> t|b|l
+                      r|x|y
+
+        Tamanho --> 0|1 = 0.5rem |2
+                    3|4|6
+        
+        Pantalla --> sm | md | lg | xl
+
+    Centrado horinzontal: 
+        mx=auto
+
+    Margenes negativos
+    Sintaxis:
+    mUBICACION-nTAMAÑO
+    mUBICACION-pantalla-nTAMAÑO
+
+    m --> Margin
+
+    ubicacion --> t | b | l
+                  r | x | y
+
+    n  --> negativo
+
+    Tamanho --> 0 | 1 | 2 
+                3 | 4 | 5
+
+    Pantalla --> sm | md | lg | xl    
+
+
+Desbordamiento
+
+    overflow-auto
+    overflow-hidden
+
+Sombras
+    Añadir
+        shadow-sm --> sombra pequenha
+        shadow --> sombra regular
+        shadow-lg --> sombra grande
+
+    Eliminar
+        shadow-note
+
+Posicionamiento
+
+    Sintaxis: 
+        position-tipo
+
+        Tipo --> static
+                 relative
+                 absolute
+                 *fixed
+                 *sticky
+
+        Fixed 
+            fixed-top
+
+        sticky
+            sticky-top
+Tamanho
+    Relativos al elemento padre:
+    Sintaxis: 
+        lado-tamanho
+
+        lado --> Horizontal (ancho) = w | mw
+                 Vertical (alto)   = h | mh
+
+        Tamanho -->  25 | 50 | 75 | 100
+
+    Relativos a la ventana
+    Sintaxis:
+        lado-100
+
+        Lado -->  Horizontal (ancho) =  vw
+                Vertical (alto)      =  wh
+
+Texto
+
+   - Alineacion
+        Sintaxis: 
+            text-direccion
+            text-pantalla-direccion
+
+            Direccion --> left | center | right | justify
+
+            Pantalla --> sm | md | lg | xl
+
+   - Tranformaciones
+        Sintaxis: text-transformacion
+
+        Transformación --> lowercase = minuscula
+                           uppercase = mayuscula
+                           capitalize = capita;
+
+   - Peso de fuente
+        Sintaxis: 
+            fw-peso
+
+            Peso --> bold | bolder | normal | light | lighter
+
+
+
+   - Cursivas
+
+        font-italic
+
+   - Reestablecer color
+        text-reset
+
+   - Decoracion de Texto
+        text-decoration-none
+
+   - Ajuste y Desbordamiento de texto
+        text-wrap
+            badge
+        text-truncate: Solo funciona con clases en bloque, como solucion le puedes aplicar
+            d-block
+            d-inline-block
+
+
+Visibilidad
+
+    visible
+
+    invisible
+
+Alineacion de elementos
+
+    Sintaxis:
+     align-direccion
+
+     Direccion --> baseline | top | middle
+                   bottom | text-top | text-bottom
+
+
+
+
+
+
+

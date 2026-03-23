@@ -1,0 +1,753 @@
+COMPONENTES DE BOOTSTRAP PARTE #1
+
+Alertas
+    Relleno
+        alert
+
+    Colores
+        alert-primary
+             -secondary
+             -danger
+             -success
+             -warning
+             -light
+             -info
+             -dark
+
+    Enlaces
+        alert-link
+
+    Contenido adicional
+        alert-heading
+
+
+    Cerrar alertas
+        alert-dismissible
+        fade
+        show
+        Boton de cierre
+            close
+            aria-label= "Close"
+            data-dismiss= "alert"
+            &times
+
+
+Botones
+    <a> | <button> | <input> | <label>
+
+    Relleno
+        btn
+
+    Colores de fondo
+        btn-primary
+            -secondary
+            -success
+            -danger
+            -warning
+            -info
+            -light
+            -dark
+            -link
+
+    Colores de borde
+        btn-outline-primary
+                    -secondary
+                    -success
+                    -danger
+                    -warning
+                    -info
+                    - light
+                    -dark
+
+    Tamanos
+        btn-sm
+            -lg
+            -block
+
+    Estados
+        --> Activo
+                <button>
+
+                <a> 
+                  active
+                  aria-pressen = "true"
+
+        --> Desactivado
+                <button>
+                    disabled
+
+                <a> 
+                  disabled
+                  aria-disabled = "true"
+
+
+        --> Alternar
+
+
+Grupo de Botones
+    Agrupar
+        btn-group
+
+    Tamanos
+        btn-group-sm
+                 -lg
+
+    Grupo orientacion vertical
+        btn-group-vertical
+
+    Agrupar grupos
+        btn-toolbar
+
+    Estado
+        -->Alternar
+
+            Elemento padre:
+            btn-group-toggle
+            data-toggle = "buttons"
+
+            Elemento hijo
+                active
+                id
+                checked
+
+
+Badges o insignias
+    Relleno
+        badge
+
+    Colores
+        badge-primary
+            -secondary
+            -danger
+            -success
+            -warning
+            -light
+            -info
+            -dark
+
+    Bordes redondeados
+
+        badge-pill
+
+    Badges & etiquetas de encabezado
+
+    Badges & etiqueta button
+    falta resolver
+
+Breadcrums
+    Cerrar
+        breadcrumb
+        breadcrumb-item
+        active
+        aria-current = "page"
+        <nav>
+        <ol>
+    Separador
+
+
+Carousel
+    Crear
+        Elemento padre
+            carrusel
+            *data-ride="carousel"
+
+            -->elemento padre
+                carousel-inner
+                active
+                <img>
+                    d-block
+                    w-100
+
+    Deslizamiento
+        slide
+
+    Crossfade
+        carousel-fade
+
+    Intervalos individuales
+       * data-interval=""
+
+
+    Controles
+        <a>
+          carousel-control-prev
+          carousel-control-next
+          href=""
+          data-slide = "prev"
+          data-slide = "next"
+
+        <span>
+        carousel-control-prev-icon
+        carousel-control-next-icon
+        * aria-hidden = "true"
+        * sr-only
+
+    Indicadores
+        <ol>
+            carousel-indicators
+        <li>
+            active
+            *dara-target=""
+            *data-slide-to=""
+
+        -->Cambiar forma
+            .carousel-indicators li{
+                width: ;
+                height: ;
+                border-radius: ;
+                background-color: ;
+                }
+
+    Diapositiva con texto
+        carouse-caption
+
+
+
+Jumbotron
+    jumbotron
+
+Objeto multimedia
+    Crear
+        -->Elemento padre
+            media
+
+        -->Elemento hijo
+            <img>
+            media-body
+
+    Alineacion
+        align-self-start
+                    -center
+                    -end
+
+    Orden
+        order-numero
+
+    Lista de objetos multimedia
+        <ul>
+        <li>
+            media
+        ...
+
+COMPONENTES DE BOOTSTRAP PARTE #2
+------------------------------------------
+Grupos de lista
+    Crear
+        --> <ul> & <li>
+        list-group
+        list-group-item
+
+        --> <div> & <a>
+        list-group
+        list-group-item
+        list-group-item-action
+    
+    Estados
+        --> Activo
+                active
+
+        -->Desactivado
+                disabled
+                *aria-disabled = "true"
+
+
+    Eliminar bordes
+        list-group-flush
+
+    Orientacion horizontal
+        list-group-horizontal
+
+    Colores de fondo
+        list-group-item-primary
+                        -secondary
+                        -success
+                        -danger
+                        -warning
+                        -info
+                        -light
+                        -dark
+
+    Contenido personalizado
+        Badges
+        Clases flexbox.
+        active
+
+    Complementos JavaScript
+        Para el grupo de lista:
+            -->Elemento padre
+            list-group
+            *id=""
+            *role-"tablist"
+
+            -->Elemento hijo
+            list-group-item
+            list-group-item-action
+            active
+            id=""
+            data-toggle="list"
+            href="#id-contenido"
+            role="tab"
+            aria-controls="nombre-del-list-item"
+
+        Para el grupo de Contenido
+            -->Elemento padre
+                tab-content
+                *id=""
+
+            -->Elemento hijo
+                tab-pane
+                fade
+                active
+                    show
+                *id=""
+                *role="tabpanel"
+                *aria-labelledby="id-del-list-group-item"
+
+
+
+
+Paginacion
+    Crear       <nav>
+     pagination <ul>
+     page-item  <li>
+     page-link  <a>
+
+    Iconos
+    <span> 
+        aria-hidden="true"
+            &laquo; -->  <<
+            &raquo; --> >>
+
+
+    Tamanos
+        pagination-lg
+        pagination-sm
+
+    Alineacin horizontal
+        justify-content-start
+                        -center
+                        -end
+
+    Estados
+    --> Activo
+        <li>
+            active
+    -->Desactivado
+        <li>
+            disabled
+            <a>
+            *aria-disabled="true"
+
+
+Tarjetas
+    Crear
+        -->Elemento padre
+            card
+
+        -->Elemento hijo
+            card-header
+                card-title
+                card-subtitle
+                card-text
+                card-link
+
+            card-body
+                card-title
+                card-subtitle
+                card-text
+                card-link
+
+
+            card-footer
+                card-title
+                card-subtitle
+                card-text
+                card-link
+
+    Tamanos
+        Uso de columnas
+        .container
+            .row
+            col-unNumero
+            col-pantalla-unNumero
+
+        Clases utilidades
+            w-25 | w-50 | w-75 | w-100
+
+        CSS Personalizado
+        width: valor fijo;
+
+    Alineacion de textos
+        Clases de utilidades
+            text-start | text-end
+            text-center | text-justify
+
+
+    Imagen
+        -->Arriba o abajo
+            card-img-top
+
+        --> Como fondo
+            card-img -->
+            card-img-overlay --> <div>
+
+        -->Izquierda o derecha
+        Grid de BOOTSTRAP
+            row
+                col
+
+    Colores de fondo
+        Utilidades, colores de fondo
+            bg-primary
+
+
+    
+    Colores de borde
+        Utilidades, colores de borde
+            border-primary
+
+    Grupos de Tarjetas
+        --> primera forma
+            card-group
+
+        --> segunda forma
+            card-deck
+
+    Tamano automatico
+        card-columns
+
+
+Collapse
+    Crear
+        1° Boton
+            <a> 
+            *data-toggle="collapse"
+            *href="#idContenido"
+            *aria-expanded="false"
+            *aria-controls="idContenido"
+
+            <button>
+            *data-toggle="collapse"
+            *href="#idContenido"
+            *aria-expanded="false"
+            *aria-controls="idContenido"
+
+
+        2° Contenido
+        collapse
+            card
+            card-body
+            *id=""
+
+    Acordeon
+        --> Elemento padre
+            accordion
+            *id=""
+
+        --> Elemento hijo
+             Crear
+        1° Boton
+            card-header
+             *id=""
+
+            <button>
+                btn
+                btn-block
+                collapsed: Aplica si el boton tiene el atributo aria-expander="false"
+                y su contenido a mstrar no tiene la clase show
+
+                *data-toggle="collapse"
+                data-target="#idContenido"
+                *aria-expanded="true or false"
+                *aria-controls="idContenido"
+                Titulo del boton
+
+
+        2° Contenido
+            collapse
+            show: Aplica solo a un elemento.
+
+            id=""
+            data-parent="#idAcordeon"
+            aria-labelledby="idCardHeader"
+
+                --> hijo
+                    card-body
+
+Formularios
+    -Unir label con un elemento
+        form-group: aplica a elementos que no sea checkbox o radio
+    -Unir label con checkbox o radio
+        form-check
+
+        --> En linea
+            form-check-inline
+
+    -Estilos
+        <input>, <textarea>, <select>
+            form control: No se aplica a los inputs de tipo check o radio
+
+            --> Tamanos
+                    form-control-lg
+                    form-control-sm
+
+        Input Range
+            form-control-range
+
+
+        Input radio o check
+            form-check-input
+
+        Label de radio o check
+            form-check-label
+
+    -Estilos personalizados
+            Unir label con checkbox o radio
+                custom-control
+                custom-checkbox
+                       -radio
+
+            Elementos en linea
+                custom-control-inline
+
+            input checkbox & radio
+                custom-control-input
+                custom-control-label
+
+            
+    -Formulario Desactivado
+        --> Forma individuales
+         *disabled
+
+         -->Formulario grupales
+            <fieldset>
+                *disabled
+
+Grupos de input
+    Crear
+     -->padre:
+            input-group
+
+
+     -->hijos:
+        Lectura o boton
+        input-group-text
+            Ubicacion antes:
+                input-group-prepend
+
+            Ubicacion despues
+                input-group-append
+
+        Campo de entrada
+            <input>
+                form-control
+
+        Tamanos
+            input-group-sm
+            input-group
+            input-group-lg
+       
+
+COMPONENTES DE BOOTSTRAP PARTE #3
+-------------------------------------
+
+Modal
+    Crear
+     1 --> Boton
+        Clases de estilo de boton
+        *data-toggle="modal"
+        *data-target="#id-contenido-modal"
+
+     2-> Contenido
+        -->Elemento padre
+            modal
+            fade
+            id=""
+            tabindex="-1"
+
+        --> Elemento hijo
+            modal-dialog
+            modal-dialog-scrollable: Aplica cuando el modal es bastante.
+            modal-dialog-centered: Aplica si quieres que el modal se muestre centrado en vertical y horizontal.
+
+            Tamano-------------------
+            modal-sm
+            modal-lg
+            modal-xl
+            -------------------------
+
+            -->hijo
+                modal-content
+                    
+                     -->hijo
+                        modal-header
+                            -->hijo
+                                close
+                                *data-dismiss="modal
+                                &times;
+
+                        modal-body
+                            -->hijo
+                             modal-title
+                             Grid de bootstrap
+
+                        modal-footer
+                            --> hijo
+                                <button>
+                                    Clases de estilo de boton
+                                    *data-dismiss="modal"
+Navegacion
+    Crear
+        a)<ul>
+            ul -> nav
+            li -> nav-item
+            a -> nav-link
+                active
+
+        b)<nav>
+            nav -> nav
+            a   -> nav-link
+                    active
+    
+    Alinear en horizontal
+        justify-content-start
+                        -end
+                        -center
+
+    Navegacion en vertical
+        flex-column
+
+    Estilos
+        a) Pildora
+            nav-pills
+        b) Pestana
+            nav-tabs
+
+    Navegacion pestana y JavaScript
+        --> Navegacion
+            <nav> o <ul>
+                nav
+                nav-tabs
+                *id=""
+                *role="tablist"
+
+            <li>
+                nav-item
+            <a>
+                nav-link
+                active
+                *id=""
+                *data-toggle="tab"
+                *href="#id-contenido"
+                *role="tab"
+                *aria-controls="id-contenido"
+                *aria-selected="true | false"
+
+        -->Contenido
+            tab-content
+            *id=""
+
+            -->hijo
+                tab-pane
+                fade
+
+                show
+                active: Aplica solo a un elemento
+
+                *id=""
+                role="tabpanel"
+                aria-labelledby="id-ancla-perteneciente"
+
+
+
+Barras de Navegacion
+        Crear
+            navbar
+            navbar-expand-lg
+                        -md
+                        -sm
+                        -xl
+
+            navbar-light
+                    -dark
+
+            bg-light
+                -primary
+                ...
+
+            --> hijos
+
+            1° Marca
+                <a>
+                navbar-brand
+
+                  -->  Hijos
+                        texto
+                        <img>
+                        *loading="lazy"
+
+            2° Boton a colapsar
+                <button>
+                navbar-toggler
+                *data-toggle="collapse"
+                *data-target="#id-contenido-nav"
+                *aria-controls="id-contenido-nav"
+                *aria-expanded="false"
+
+                --> Hijos
+                    span    
+                        navbar-toggler-icon
+
+            3° Contenido del nav
+                collapse
+                navbar-collapse
+                *id=""
+
+                --> Hijos
+                    <ul>
+                        navbar-nav
+
+                        <li>
+                            nav-item
+                            active: solo aplica a un elemento
+                            
+                            <a>
+                                nav-link
+
+                                disabled
+                                *aria-disabled="true"
+
+        Dropdown
+            <li>
+                nav-item
+                dropdown
+
+            -->Hijos
+                1° <a> (Boton)
+                    nav-link
+                    dropdown-toggle
+                    *id=""
+                    *data-toggle="dropdown"
+                    aria-haspopup="true"
+                    aria-expanded="false"
+
+                2° Contenido del dropdown
+                    dropdown-menu
+                    *aria-labelledby=""id-boton-dropdown
+
+                    -->Hijo
+                        <a>
+                            dropdown-item
+        
+        Formulario
+            Formulario en linea
+
+        Contenedores
+            container
+            container-fluid
+
+        Ubicacion
+            fixed-top
+                -bottom
+
+            sticky-top

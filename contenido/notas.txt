@@ -1,0 +1,119 @@
+Tipografia:
+    Encabezados
+        h1
+        h2
+        ...
+        h6
+
+    Elementos destacados
+    Encabezados 
+            display-1
+                   -2
+                   -3
+                   -4
+
+    Parrafos
+            lead
+
+    Etiquetas de texto:
+    <mark>  <del>   <s>  <u> 
+    <small> <strong>    <em>    <abbr>
+    <kbd>   <var>
+
+    etiqueta abbr
+        initialism
+
+    etiqueta code
+        &lt;
+        less than
+
+        &gt;
+        greater than
+
+        pre
+
+    Etiqueta blockquote
+
+    Destacar
+        blockquote
+
+        Anadir al autor
+        blockquote-footer
+
+    Listas  
+        Eliminar margen y vinetas
+        list-unstyled
+
+        Listas en linea
+        list-inline
+        list-inline-item   
+
+Imagenes.
+    Imagen responsive
+        img-fluid
+
+    Imagen con borde
+        img-thumbnail
+
+    Figure & figcation
+        figure
+        figure-caption
+        figure-img
+
+Tablas
+      Clase general
+        table
+
+      Subtitulo
+
+
+      Colores
+        Para <table>
+            table-dark
+
+
+        Para todas las Etiquetas
+            table-primary
+                 -secondary
+                 -success
+                 -danger
+                 -warning
+                 -info
+                 -light
+                 -dark
+
+        bg-primary
+          -secondary
+           -success
+           ...
+
+
+      Bordes
+        Anadir Bordes
+            table-bordered
+
+        Eliminar
+            table-borderless
+
+      Efecto hover
+        table-hover
+
+      Tablas pequenas
+        table-sm
+
+      Tablas responsivas     
+        table-responsive
+
+        tamano receptivo
+         table-responsive-pantalla
+         
+    
+
+
+
+
+
+
+
+
+
